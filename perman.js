@@ -153,6 +153,53 @@
   const helpBackBtn = document.getElementById("help-back-btn");
   const helpSentCard = document.getElementById("help-sent-card");
   const sentQuote = document.getElementById("sent-quote");
+  const emailStatus = document.getElementById("email-status");
+  const EMAIL_ENDPOINT = "https://formsubmit.co/ajax/visheshpoojary158@gmail.com";
+
+  async function sendHelpEmail(message) {
+    if (emailStatus) {
+      emailStatus.textContent = "Sending to Perman's email...";
+      emailStatus.className = "email-status is-sending";
+    }
+
+    try {
+      const res = await fetch(EMAIL_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          _subject: "Help Request from Meenamma! 🦸‍♂️",
+          _captcha: "false",
+          _template: "table",
+          From: "Meenamma (Birthday Website)",
+          Help_Message: message,
+        }),
+      });
+
+      const data = await res.json().catch(() => ({}));
+      const ok = res.ok && (data.success === "true" || data.success === true);
+
+      if (emailStatus) {
+        if (ok) {
+          emailStatus.textContent = "Sent to Perman's email! ✉️";
+          emailStatus.className = "email-status is-sent";
+        } else if (typeof data.message === "string" && data.message.toLowerCase().includes("activation")) {
+          emailStatus.textContent = "Check Perman's inbox once to activate email delivery! ✉️";
+          emailStatus.className = "email-status is-pending";
+        } else {
+          emailStatus.textContent = "Could not deliver email right now — saved here!";
+          emailStatus.className = "email-status is-error";
+        }
+      }
+    } catch (_) {
+      if (emailStatus) {
+        emailStatus.textContent = "Offline right now — message saved locally!";
+        emailStatus.className = "email-status is-error";
+      }
+    }
+  }
   const arrivalAudio = document.getElementById("arrival-audio");
   const arrivalAudioBtn = document.getElementById("arrival-audio-btn");
   const arrivalAudioIcon = document.getElementById("arrival-audio-icon");
@@ -310,6 +357,7 @@
     permanSubtitle.textContent = "Message received loud and clear! 🚀";
     celebrationBurst();
     playArrivalAudio();
+    sendHelpEmail(message);
   });
 
   thankYouBtn.addEventListener("click", () => {
