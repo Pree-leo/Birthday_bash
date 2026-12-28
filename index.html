@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Meenamma! ✨🎉</title>
+  <meta name="description" content="A joyful, sparkling birthday celebration page for Meenamma!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Pacifico&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Full-viewport confetti & sparkle canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating dreamy background orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <span class="orb orb-5"></span>
+  </div>
+
+  <!-- Scattered twinkling CSS/SVG sparkles -->
+  <div class="sparkle-layer" id="sparkle-layer" aria-hidden="true"></div>
+
+  <!-- Festive top bunting garland -->
+  <header class="bunting-wrap" aria-hidden="true">
+    <svg class="bunting-svg" viewBox="0 0 1200 110" preserveAspectRatio="xMidYTop slice">
+      <path d="M-20,12 Q300,68 600,18 T1220,14" fill="none" stroke="#ff9f1c" stroke-width="3.5" stroke-linecap="round" />
+      <g class="flags">
+        <polygon points="40,22 92,32 58,84" fill="#ff5d8f" />
+        <polygon points="118,35 172,42 138,94" fill="#ffd166" />
+        <polygon points="198,44 252,47 224,99" fill="#06d6a0" />
+        <polygon points="278,46 332,44 308,97" fill="#ff8c42" />
+        <polygon points="358,42 412,37 390,90" fill="#9b5de5" />
+        <polygon points="438,34 492,27 472,80" fill="#00bbf9" />
+        <polygon points="518,24 572,18 552,72" fill="#ff5d8f" />
+        <polygon points="618,17 672,21 644,75" fill="#ffd166" />
+        <polygon points="698,25 752,32 720,85" fill="#06d6a0" />
+        <polygon points="778,36 832,43 796,95" fill="#ff8c42" />
+        <polygon points="858,44 912,46 882,99" fill="#f15bb5" />
+        <polygon points="938,44 992,41 968,94" fill="#00bbf9" />
+        <polygon points="1018,38 1072,30 1052,84" fill="#ffd166" />
+        <polygon points="1098,26 1152,18 1136,74" fill="#ff5d8f" />
+      </g>
+      <!-- Tiny gold dots on the garland string -->
+      <circle cx="92" cy="32" r="4.5" fill="#fff8e1" />
+      <circle cx="252" cy="47" r="4.5" fill="#fff8e1" />
+      <circle cx="412" cy="37" r="4.5" fill="#fff8e1" />
+      <circle cx="572" cy="18" r="4.5" fill="#fff8e1" />
+      <circle cx="752" cy="32" r="4.5" fill="#fff8e1" />
+      <circle cx="912" cy="46" r="4.5" fill="#fff8e1" />
+      <circle cx="1072" cy="30" r="4.5" fill="#fff8e1" />
+    </svg>
+  </header>
+
+  <main class="page">
+    <!-- HOME HERO SECTION -->
+    <section class="hero" id="home" aria-label="Birthday greeting">
+      <div class="hero-badge">
+        <span class="badge-star">✦</span>
+        <span>It's Celebration Time</span>
+        <span class="badge-star">✦</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line-top">
+          <svg class="title-sparkle s-left" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="#ffb703" />
+          </svg>
+          Happy Birthday
+          <svg class="title-sparkle s-right" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2Z" fill="#ff5d8f" />
+          </svg>
+        </span>
+        <span class="title-name">Meenamma!</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Wishing you a day bursting with pure joy, endless laughter, golden sparkles, and all your favourite things! ✨
+      </p>
+
+      <!-- FEATURED PHOTO POLAROID CARD -->
+      <div class="photo-stage">
+        <div class="halo-ring" aria-hidden="true"></div>
+
+        <!-- Floating decorative sparkles around photo -->
+        <svg class="float-star fs-1" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#ffd166" />
+        </svg>
+        <svg class="float-star fs-2" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#ff5d8f" />
+        </svg>
+        <svg class="float-star fs-3" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#06d6a0" />
+        </svg>
+        <svg class="float-star fs-4" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#9b5de5" />
+        </svg>
+
+        <span class="floating-emoji fe-1" aria-hidden="true">🎉</span>
+        <span class="floating-emoji fe-2" aria-hidden="true">🌸</span>
+        <span class="floating-emoji fe-3" aria-hidden="true">✨</span>
+        <span class="floating-emoji fe-4" aria-hidden="true">🎈</span>
+
+        <button class="photo-card" id="photo-card" type="button" title="Click for a confetti burst!">
+          <span class="tape-strip" aria-hidden="true"></span>
+          <div class="photo-frame">
+            <img
+              src="assets/meenamma.png"
+              alt="Meenamma smiling in festive traditional jewelry"
+              width="232"
+              height="283"
+            />
+          </div>
+          <span class="photo-caption">Our Favourite Superstar ✨</span>
+          <span class="photo-hint">Tap for sparkles!</span>
+        </button>
+      </div>
+
+      <!-- JOYFUL ACTION BUTTONS -->
+      <div class="cta-row">
+        <button class="btn btn-primary" id="confetti-btn" type="button">
+          <span class="btn-icon">🎉</span>
+          Pop Confetti!
+        </button>
+        <button class="btn btn-secondary" id="music-btn" type="button" aria-pressed="false">
+          <span class="btn-icon" id="music-icon">🎶</span>
+          <span id="music-label">Play Birthday Wish</span>
+        </button>
+        <audio id="birthday-audio" src="assets/happy-birthday-meenamma.wav" preload="auto"></audio>
+        <a class="btn btn-sunny" href="#cake-section">
+          <span class="btn-icon">🎂</span>
+          Make a Wish
+        </a>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BIRTHDAY CAKE SECTION -->
+    <section class="card-section" id="cake-section" aria-labelledby="cake-heading">
+      <div class="section-pill">Make a Birthday Wish</div>
+      <h2 class="section-title" id="cake-heading">Blow Out the Candles! 🎂</h2>
+      <p class="section-copy" id="cake-status">
+        Tap each flickering candle — or hit the button below — to make your brightest wish!
+      </p>
+
+      <div class="cake-stage">
+        <div class="candles-row" id="candles-row" role="group" aria-label="Birthday candles">
+          <button class="candle" type="button" data-lit="true" aria-label="Candle 1, lit">
+            <span class="flame"><span class="flame-inner"></span></span>
+            <span class="smoke"></span>
+            <span class="wick"></span>
+            <span class="stick s-pink"></span>
+          </button>
+          <button class="candle" type="button" data-lit="true" aria-label="Candle 2, lit">
+            <span class="flame"><span class="flame-inner"></span></span>
+            <span class="smoke"></span>
+            <span class="wick"></span>
+            <span class="stick s-teal"></span>
+          </button>
+          <button class="candle" type="button" data-lit="true" aria-label="Candle 3, lit">
+            <span class="flame"><span class="flame-inner"></span></span>
+            <span class="smoke"></span>
+            <span class="wick"></span>
+            <span class="stick s-gold"></span>
+          </button>
+          <button class="candle" type="button" data-lit="true" aria-label="Candle 4, lit">
+            <span class="flame"><span class="flame-inner"></span></span>
+            <span class="smoke"></span>
+            <span class="wick"></span>
+            <span class="stick s-purple"></span>
+          </button>
+          <button class="candle" type="button" data-lit="true" aria-label="Candle 5, lit">
+            <span class="flame"><span class="flame-inner"></span></span>
+            <span class="smoke"></span>
+            <span class="wick"></span>
+            <span class="stick s-coral"></span>
+          </button>
+        </div>
+
+        <div class="cake-body" aria-hidden="true">
+          <div class="cake-tier-top">
+            <div class="icing-drips">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="sprinkles">
+              <i style="--x:14%; --y:24%; --r:20deg; --c:#ff5d8f;"></i>
+              <i style="--x:30%; --y:18%; --r:-35deg; --c:#06d6a0;"></i>
+              <i style="--x:48%; --y:28%; --r:15deg; --c:#ffd166;"></i>
+              <i style="--x:66%; --y:20%; --r:-20deg; --c:#9b5de5;"></i>
+              <i style="--x:82%; --y:26%; --r:40deg; --c:#00bbf9;"></i>
+              <i style="--x:22%; --y:46%; --r:-12deg; --c:#fff;"></i>
+              <i style="--x:56%; --y:44%; --r:30deg; --c:#fff;"></i>
+              <i style="--x:74%; --y:48%; --r:-25deg; --c:#ff8c42;"></i>
+            </div>
+          </div>
+          <div class="cake-tier-bottom">
+            <div class="cake-band"></div>
+            <div class="cake-dots">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="blow-btn" type="button">
+        <span class="btn-icon">💨</span>
+        <span id="blow-label">Blow All Candles</span>
+      </button>
+
+      <div class="wish-banner" id="wish-banner" hidden>
+        ✨ Yay! May every single wish you made come true, Meenamma! ✨
+      </div>
+    </section>
+
+    <!-- JOYFUL WISH CARDS GRID -->
+    <section class="wishes-section" aria-labelledby="wishes-heading">
+      <div class="section-pill pill-teal">Four Big Cheers</div>
+      <h2 class="section-title" id="wishes-heading">Sparkling Wishes For You</h2>
+      <p class="section-copy">Tap any card for a little extra sparkle!</p>
+
+      <div class="wishes-grid">
+        <button class="wish-card wc-sunny" type="button" data-note="May every morning greet you with sunshine, warm smiles, and good vibes!">
+          <span class="wish-emoji">🌞</span>
+          <h3>Bright Days</h3>
+          <p class="wish-text">Golden sunshine and cheerful energy wherever you go.</p>
+        </button>
+
+        <button class="wish-card wc-coral" type="button" data-note="Here's to belly laughs, silly inside jokes, and unforgettable memories!">
+          <span class="wish-emoji">😂</span>
+          <h3>Big Laughs</h3>
+          <p class="wish-text">Non-stop giggles and iconic moments all year long.</p>
+        </button>
+
+        <button class="wish-card wc-mint" type="button" data-note="May your boldest dreams take flight and turn into joyful adventures!">
+          <span class="wish-emoji">🚀</span>
+          <h3>Grand Wins</h3>
+          <p class="wish-text">Awesome surprises, proud milestones, and happy leaps.</p>
+        </button>
+
+        <button class="wish-card wc-violet" type="button" data-note="Never stop glowing — the world is so much brighter with you in it!">
+          <span class="wish-emoji">💖</span>
+          <h3>Endless Sparkle</h3>
+          <p class="wish-text">Wrapped in love, kindness, music, and magic always.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECRET PASSWORD KEYPAD SECTION -->
+    <section class="lock-section" id="password-section" aria-labelledby="lock-heading">
+      <div class="section-pill pill-pink">Secret Surprise</div>
+      <h2 class="section-title" id="lock-heading">Enter Password 🔐</h2>
+      <p class="section-copy" id="lock-status">
+        Tap the 4-digit secret code on the keypad below to unlock Meenamma's surprise!
+      </p>
+
+      <div class="keypad-wrap" id="keypad-wrap">
+        <div class="pin-display" id="pin-display" role="status" aria-live="polite" aria-label="Entered digits: 0 of 4">
+          <span class="pin-slot" aria-hidden="true"></span>
+          <span class="pin-slot" aria-hidden="true"></span>
+          <span class="pin-slot" aria-hidden="true"></span>
+          <span class="pin-slot" aria-hidden="true"></span>
+        </div>
+
+        <p class="lock-feedback" id="lock-feedback" role="alert" aria-live="polite"></p>
+
+        <div class="keypad-grid" role="group" aria-label="Number keypad">
+          <button class="key-btn" type="button" data-digit="1">1</button>
+          <button class="key-btn" type="button" data-digit="2">2</button>
+          <button class="key-btn" type="button" data-digit="3">3</button>
+          <button class="key-btn" type="button" data-digit="4">4</button>
+          <button class="key-btn" type="button" data-digit="5">5</button>
+          <button class="key-btn" type="button" data-digit="6">6</button>
+          <button class="key-btn" type="button" data-digit="7">7</button>
+          <button class="key-btn" type="button" data-digit="8">8</button>
+          <button class="key-btn" type="button" data-digit="9">9</button>
+          <button class="key-btn key-action key-clear" type="button" data-action="clear" aria-label="Clear code">Clear</button>
+          <button class="key-btn" type="button" data-digit="0">0</button>
+          <button class="key-btn key-action key-back" type="button" data-action="back" aria-label="Backspace">⌫</button>
+        </div>
+
+        <button class="btn btn-primary unlock-btn" id="unlock-btn" type="button">
+          <span class="btn-icon">✨</span>
+          Unlock Surprise
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with heaps of joy, colours &amp; sparkles for <strong>Meenamma</strong> ✨🎉</p>
+  </footer>
+
+  <!-- Toast popup for flipped wish cards -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

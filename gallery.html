@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perman as Meenamma — Iconic Clicks ✨📸</title>
+  <meta name="description" content="Shuffled snapshots of Perman as Meenamma glowing across the screen one by one!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Pacifico&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="perman-body gallery-lights-body">
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <span class="orb orb-5"></span>
+  </div>
+
+  <div class="sparkle-layer" id="sparkle-layer" aria-hidden="true"></div>
+
+  <header class="bunting-wrap" aria-hidden="true">
+    <svg class="bunting-svg" viewBox="0 0 1200 110" preserveAspectRatio="xMidYTop slice">
+      <path d="M-20,12 Q300,68 600,18 T1220,14" fill="none" stroke="#ff9f1c" stroke-width="3.5" stroke-linecap="round" />
+      <g class="flags">
+        <polygon points="40,22 92,32 58,84" fill="#ff5d8f" />
+        <polygon points="118,35 172,42 138,94" fill="#ffd166" />
+        <polygon points="198,44 252,47 224,99" fill="#06d6a0" />
+        <polygon points="278,46 332,44 308,97" fill="#ff8c42" />
+        <polygon points="358,42 412,37 390,90" fill="#9b5de5" />
+        <polygon points="438,34 492,27 472,80" fill="#00bbf9" />
+        <polygon points="518,24 572,18 552,72" fill="#ff5d8f" />
+        <polygon points="618,17 672,21 644,75" fill="#ffd166" />
+        <polygon points="698,25 752,32 720,85" fill="#06d6a0" />
+        <polygon points="778,36 832,43 796,95" fill="#ff8c42" />
+        <polygon points="858,44 912,46 882,99" fill="#f15bb5" />
+        <polygon points="938,44 992,41 968,94" fill="#00bbf9" />
+        <polygon points="1018,38 1072,30 1052,84" fill="#ffd166" />
+        <polygon points="1098,26 1152,18 1136,74" fill="#ff5d8f" />
+      </g>
+    </svg>
+  </header>
+
+  <!-- Minimal floating header & footer so the whole screen is open for glowing photos -->
+  <div class="lights-hud-top" id="lights-hud-top">
+    <a class="back-pill lights-back" href="rest.html">← Back</a>
+    <div class="lights-title-wrap">
+      <h1 class="lights-title">Perman as Meenamma!</h1>
+      <span class="lights-counter" id="reel-counter" aria-live="polite">1 / 11</span>
+    </div>
+  </div>
+
+  <!-- Full-viewport stage where small glowing photos appear one by one in random spots -->
+  <main class="lights-stage" id="lights-stage" aria-label="Perman as Meenamma glowing snapshots"></main>
+
+  <audio id="gallery-audio" src="assets/gallery-music.mp3" preload="auto"></audio>
+
+  <div class="lights-hud-bottom" id="lights-hud-bottom">
+    <button class="btn btn-primary lights-audio-btn" id="gallery-audio-btn" type="button" aria-pressed="false">
+      <span id="ga-icon">🔊</span>
+      <span id="ga-label">Play with Music</span>
+    </button>
+    <a class="btn btn-secondary lights-home-btn" href="index.html">
+      <span class="btn-icon">🎂</span>
+      Back to Birthday Page
+    </a>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
