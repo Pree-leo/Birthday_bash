@@ -333,16 +333,19 @@
     birthdayAudio.pause();
     birthdayAudio.currentTime = 0;
     resetAudioUI();
+    if (window.bgMusic) window.bgMusic.resumeAfterClip();
   }
 
   birthdayAudio.addEventListener("ended", () => {
     resetAudioUI();
     celebrationBurst();
+    if (window.bgMusic) window.bgMusic.resumeAfterClip();
   });
 
   birthdayAudio.addEventListener("error", () => {
     resetAudioUI();
     showToast("Couldn't play the birthday audio clip right now.");
+    if (window.bgMusic) window.bgMusic.resumeAfterClip();
   });
 
   musicBtn.addEventListener("click", async () => {
@@ -352,6 +355,7 @@
     }
 
     try {
+      if (window.bgMusic) window.bgMusic.pauseForClip();
       birthdayAudio.currentTime = 0;
       await birthdayAudio.play();
       musicBtn.classList.add("playing");
@@ -361,6 +365,7 @@
       showToast("Happy Birthday Meenamma! 🎶✨");
     } catch (_) {
       resetAudioUI();
+      if (window.bgMusic) window.bgMusic.resumeAfterClip();
       showToast("Tap again to allow audio playback.");
     }
   });

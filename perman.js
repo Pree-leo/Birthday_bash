@@ -296,6 +296,7 @@
   function openHelpTextbox() {
     stopArrivalAudio();
     stopShyAudio();
+    if (window.bgMusic) window.bgMusic.resumeAfterClip();
     questionStage.hidden = true;
     helpSentCard.hidden = true;
     if (shyCard) shyCard.hidden = true;
@@ -316,6 +317,7 @@
   function showQuestion() {
     stopArrivalAudio();
     stopShyAudio();
+    if (window.bgMusic) window.bgMusic.resumeAfterClip();
     helpBox.hidden = true;
     if (shyCard) shyCard.hidden = true;
     if (permanPhotoStage) permanPhotoStage.hidden = false;
@@ -355,6 +357,7 @@
     helpForm.hidden = true;
     helpSentCard.hidden = false;
     permanSubtitle.textContent = "Message received loud and clear! 🚀";
+    if (window.bgMusic) window.bgMusic.pauseForClip();
     celebrationBurst();
     playArrivalAudio();
     sendHelpEmail(message);
@@ -362,6 +365,7 @@
 
   thankYouBtn.addEventListener("click", () => {
     stopArrivalAudio();
+    if (window.bgMusic) window.bgMusic.pauseForClip();
     helpSentCard.hidden = true;
     shyCard.hidden = false;
     permanSubtitle.textContent = "Happy to help! ✨";
